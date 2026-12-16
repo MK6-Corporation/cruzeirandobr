@@ -1,0 +1,41 @@
+CRUZEIRANDO BR · SITE INSTITUCIONAL + PRÓXIMOS CRUZEIROS
+=========================================================
+
+COMO PUBLICAR
+GitHub: cada push na branch main publica sozinho (GitHub Actions > "Publicar site").
+Endereço: https://mk6-corporation.github.io/cruzeirandobr/
+
+COMO SUBIR NA HOSTINGER (alternativa)
+1. Gerenciador de arquivos > public_html.
+2. Envie o cruzeirando-br.zip e extraia ali. O index.html precisa ficar direto em public_html.
+3. Abra o domínio e teste o botão de WhatsApp e o formulário pelo celular.
+
+COMO TROCAR OS CRUZEIROS (o mais importante)
+- Só mexa em assets/js/cruzeiros.js. Cada bloco { ... } vira um cartão, na ordem do arquivo.
+- Para tirar um cruzeiro: apague o bloco dele. Para incluir: copie um bloco e troque os dados.
+- Atualize CRUZEIROS_ATUALIZADO_EM com a data em que os valores foram consultados.
+- Cruzeiro com data de saída já passada some sozinho do site.
+- Os filtros (Réveillon, Travessias...) aparecem sozinhos conforme as categorias usadas.
+- Foto: coloque a imagem em assets/img/ (webp, até ~200 KB) e informe o caminho em "foto".
+  Sem foto confirmada do navio, deixe foto: "" (o cartão mostra o nome do navio em azul).
+- O formulário de cotação lista os mesmos cruzeiros automaticamente.
+
+JÁ CONFIGURADO
+- Meta Pixel 1682151156723885 (assets/js/main.js)
+- CNPJ e Cadastur 59.488.136/0001-35 (Cadastur válido até 26/02/2027: renovar antes)
+- Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
+
+PENDENTE
+[ ] Revisar a política de privacidade (privacidade.html é um rascunho)
+[ ] Foto oficial do Costa Diadema, se esse cruzeiro voltar ao site
+
+EVENTOS DO META PIXEL (assets/js/main.js)
+- PageView ........ ao abrir a página
+- ViewContent ..... quando a seção "Próximos cruzeiros" aparece na tela
+- Contact ......... clique em qualquer botão de WhatsApp (cartão leva id do cruzeiro e valor)
+- InitiateCheckout  primeiro clique/foco no formulário
+- Lead ............ envio do formulário (antes de abrir o WhatsApp)
+
+FORMULÁRIO
+Monta a mensagem e abre o WhatsApp (21) 96653-4511 com nome, cruzeiro, pessoas, data e cidade.
+UTMs e fbclid da URL entram no fim da mensagem como "origem", para saber de qual campanha veio.
