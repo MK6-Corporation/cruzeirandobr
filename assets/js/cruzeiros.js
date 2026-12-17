@@ -26,8 +26,9 @@
      precoNota   o que o preço considera (cabine, ocupação, taxas)
      destaque    frase curta opcional (ex.: forma de pagamento confirmada)
      parcela     texto opcional de parcelamento confirmado na cotação
-     foto        caminho da imagem em assets/img/ ou ""
-     fotoAlt     descrição da foto
+     fotos       lista de fotos do carrossel: { src, alt, credito }
+                 (credito só quando a licença pede, ex.: fotos do Wikimedia Commons)
+                 sem foto confirmada do navio, deixe fotos: [] (fundo azul com o nome)
    ========================================================================= */
 
 window.CRUZEIROS_ATUALIZADO_EM = "16/12/2026"; // data da consulta dos valores (Krooze)
@@ -48,8 +49,12 @@ window.CRUZEIROS = [
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
     parcela: "ou 12x de R$ 1.443,51 sem juros (cabine para 2)",
     destaque: "Passa a virada do ano em Punta del Este, no Uruguai.",
-    foto: "assets/img/msc-meraviglia.webp",
-    fotoAlt: "Navio MSC Meraviglia navegando"
+    fotos: [
+      { src: "assets/img/msc-meraviglia.webp", alt: "Navio MSC Meraviglia navegando" },
+      { src: "assets/img/msc-meraviglia-deck.webp", alt: "Deck da piscina do MSC Meraviglia" },
+      { src: "assets/img/msc-meraviglia-islandia.webp", alt: "MSC Meraviglia atracado na Islândia", credito: "Foto: Laurent Petelet · CC BY-SA 4.0" },
+      { src: "assets/img/msc-meraviglia-malta.webp", alt: "MSC Meraviglia no Grand Harbour, em Malta", credito: "Foto: Estormiz · CC0" }
+    ]
   },
   {
     id: "reveillon-virtuosa-2027",
@@ -66,8 +71,12 @@ window.CRUZEIROS = [
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
     parcela: "ou 12x de R$ 1.491,84 sem juros (cabine para 2)",
     destaque: "O navio está em Copacabana na noite de 31/12. Roteiro só pelo Brasil: basta o RG.",
-    foto: "assets/img/msc-virtuosa-card.webp",
-    fotoAlt: "Navio MSC Virtuosa em alto-mar"
+    fotos: [
+      { src: "assets/img/msc-virtuosa-card.webp", alt: "Navio MSC Virtuosa em alto-mar" },
+      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+    ]
   },
   {
     id: "virtuosa-brasil-barcelona-rio",
@@ -84,8 +93,12 @@ window.CRUZEIROS = [
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
     parcela: "ou 12x de R$ 1.462,17 sem juros (cabine para 2)",
     destaque: "Cruza o Atlântico com paradas nas Canárias e no Marrocos. A volta (aéreo) é à parte.",
-    foto: "assets/img/msc-virtuosa-card.webp",
-    fotoAlt: "Navio MSC Virtuosa em alto-mar"
+    fotos: [
+      { src: "assets/img/msc-virtuosa-card.webp", alt: "Navio MSC Virtuosa em alto-mar" },
+      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+    ]
   },
   {
     id: "virtuosa-brasil-barcelona-santos",
@@ -102,7 +115,11 @@ window.CRUZEIROS = [
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
     parcela: "ou 12x de R$ 1.485,34 sem juros (cabine para 2)",
     destaque: "Mesma travessia, embarcando um dia antes em Santos. A volta (aéreo) é à parte.",
-    foto: "assets/img/msc-virtuosa.webp",
-    fotoAlt: "Navio MSC Virtuosa em alto-mar"
+    fotos: [
+      { src: "assets/img/msc-virtuosa.webp", alt: "Navio MSC Virtuosa em alto-mar" },
+      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
+      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+    ]
   }
 ];

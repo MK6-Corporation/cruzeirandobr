@@ -26,6 +26,7 @@
 </head>
 <body>
 
+<div class="progresso" id="progresso" aria-hidden="true"></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo" id="topo">
@@ -36,6 +37,7 @@
     </a>
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#sobre">Quem somos</a>
+      <a href="#para-quem">Para quem</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#cruzeiros">Próximos cruzeiros</a>
       <a href="#duvidas">Dúvidas</a>
@@ -51,7 +53,7 @@
 
   <!-- HERO -->
   <section class="hero" id="inicio">
-    <div class="hero__foto">
+    <div class="hero__foto" id="heroMidia">
       <img src="assets/img/msc-virtuosa.webp" alt="Navio MSC Virtuosa navegando em mar aberto" width="2000" height="1693" fetchpriority="high">
     </div>
     <div class="wrap hero__texto">
@@ -67,6 +69,47 @@
         <li><b>Preço por pessoa</b><span>com taxas e inclusões claras</span></li>
         <li><b>Do orçamento ao embarque</b><span>com guia do passageiro</span></li>
       </ul>
+    </div>
+  </section>
+
+  <!-- FAIXA EM MOVIMENTO -->
+  <div class="faixa" aria-label="Especialistas em cruzeiros">
+    <div class="faixa__trilho">
+      <ul class="faixa__itens">
+        <li>Especialistas em cruzeiros</li>
+        <li>Atendimento humano no WhatsApp</li>
+        <li>Preço por pessoa, sem letra miúda</li>
+        <li class="faixa__orgulho">LGBTQIA+ friendly</li>
+        <li>Do orçamento ao embarque</li>
+        <li>MSC, Costa e outras companhias</li>
+      </ul>
+      <ul class="faixa__itens" aria-hidden="true">
+        <li>Especialistas em cruzeiros</li>
+        <li>Atendimento humano no WhatsApp</li>
+        <li>Preço por pessoa, sem letra miúda</li>
+        <li class="faixa__orgulho">LGBTQIA+ friendly</li>
+        <li>Do orçamento ao embarque</li>
+        <li>MSC, Costa e outras companhias</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PARA QUEM -->
+  <section class="sec sec--claro sec--perfis" id="para-quem">
+    <div class="wrap">
+      <div class="sec__topo revela">
+        <p class="etiqueta etiqueta--escura">Cruzeiro é pra todo mundo</p>
+        <h2>Aqui todo mundo embarca do jeito que é</h2>
+        <p class="sec__sub">Casal, família, turma de amigos, primeira vez ou veterano de navio: a gente entende o seu jeito de viajar e indica o navio, o roteiro e a cabine que combinam com você.</p>
+      </div>
+      <div class="perfis">
+        <article class="perfil revela"><span class="perfil__ico" aria-hidden="true">♥</span><h3>Casais</h3><p>Lua de mel, bodas ou só uma pausa a dois. Cabine com varanda, jantar especial e pôr do sol no deck.</p></article>
+        <article class="perfil revela"><span class="perfil__ico" aria-hidden="true">✦</span><h3>Turma de amigos</h3><p>Réveillon, Carnaval e festa a bordo. Cabines próximas, pacote de bebidas e roteiro com praia.</p></article>
+        <article class="perfil revela"><span class="perfil__ico" aria-hidden="true">☀</span><h3>Famílias</h3><p>Parque aquático, clube infantil e cabine para até 4. A gente explica o que vale para as crianças.</p></article>
+        <article class="perfil revela"><span class="perfil__ico" aria-hidden="true">⚓</span><h3>Primeira vez</h3><p>Nunca fez cruzeiro? A gente explica tudo: documentos, mala, taxas e como funciona a bordo.</p></article>
+        <article class="perfil revela"><span class="perfil__ico" aria-hidden="true">✈</span><h3>Grandes viagens</h3><p>Travessias para a Europa, com dias de alto-mar, Canárias e Mediterrâneo. Para quem sonha alto.</p></article>
+        <article class="perfil perfil--orgulho revela"><span class="perfil__ico perfil__ico--arco" aria-hidden="true"></span><h3>LGBTQIA+</h3><p>Agência LGBTQIA+ friendly. Casal ou turma, você é atendido sem julgamento e sem precisar explicar nada.</p></article>
+      </div>
     </div>
   </section>
 
@@ -247,6 +290,10 @@
           <input id="f-nome" name="nome" type="text" autocomplete="name" required>
         </div>
         <div class="campo">
+          <label for="f-whats">Seu WhatsApp (com DDD)</label>
+          <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(21) 99999-9999" required>
+        </div>
+        <div class="campo">
           <label for="f-cruzeiro">Qual cruzeiro te interessa?</label>
           <select id="f-cruzeiro" name="cruzeiro"></select>
         </div>
@@ -273,8 +320,8 @@
         </label>
         <p class="form__erro" id="formErro" role="alert"></p>
         <!-- UTMs e fbclid, preenchidos pelo main.js -->
-        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="fbclid">
-        <button class="btn btn--ouro btn--largo" type="submit">Receber cotação no WhatsApp</button>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term"><input type="hidden" name="fbclid"><input type="hidden" name="gclid">
+        <button class="btn btn--ouro btn--largo" type="submit" id="formBtn">Receber cotação no WhatsApp</button>
       </form>
     </div>
   </section>

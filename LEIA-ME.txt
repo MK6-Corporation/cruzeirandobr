@@ -16,8 +16,9 @@ COMO TROCAR OS CRUZEIROS (o mais importante)
 - Atualize CRUZEIROS_ATUALIZADO_EM com a data em que os valores foram consultados.
 - Cruzeiro com data de saída já passada some sozinho do site.
 - Os filtros (Réveillon, Travessias...) aparecem sozinhos conforme as categorias usadas.
-- Foto: coloque a imagem em assets/img/ (webp, até ~200 KB) e informe o caminho em "foto".
-  Sem foto confirmada do navio, deixe foto: "" (o cartão mostra o nome do navio em azul).
+- Fotos: cada cruzeiro tem uma lista "fotos" que vira um carrossel no cartão:
+    fotos: [ { src:"assets/img/arquivo.webp", alt:"descrição", credito:"Foto: autor · licença" } ]
+  Use só foto do navio anunciado (webp, até ~200 KB). Fotos da Wikimedia Commons exigem o crédito.
 - O formulário de cotação lista os mesmos cruzeiros automaticamente.
 
 JÁ CONFIGURADO
@@ -26,6 +27,10 @@ JÁ CONFIGURADO
 - Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
 
 PENDENTE
+[ ] PLANILHA_URL em assets/js/main.js: instalar automacao/planilha-leads.gs na planilha
+    (instruções no topo do arquivo) e colar a URL /exec do App da Web
+[ ] Vídeos do cliente no topo: HERO_VIDEO e HERO_VIDEO_MOBILE em assets/js/main.js
+    (mp4 sem som, até ~4 MB, em assets/video/)
 [ ] Revisar a política de privacidade (privacidade.html é um rascunho)
 [ ] Foto oficial do Costa Diadema, se esse cruzeiro voltar ao site
 
@@ -37,5 +42,8 @@ EVENTOS DO META PIXEL (assets/js/main.js)
 - Lead ............ envio do formulário (antes de abrir o WhatsApp)
 
 FORMULÁRIO
-Monta a mensagem e abre o WhatsApp (21) 96653-4511 com nome, cruzeiro, pessoas, data e cidade.
-UTMs e fbclid da URL entram no fim da mensagem como "origem", para saber de qual campanha veio.
+1. Grava o lead na planilha "LEADS CRUZEIRANDO", aba SITE CRUZEIRANDO (nome, WhatsApp, cruzeiro,
+   pessoas, quando, cidade, UTMs, fbclid, gclid, dispositivo), com status "Novo".
+2. Dispara Lead e Contact no Pixel.
+3. Abre o WhatsApp (21) 96653-4511 com o nome e o cruzeiro escolhido na mensagem.
+O botão "Quero cotar este cruzeiro" de cada cartão já deixa o cruzeiro marcado no formulário.
