@@ -7,7 +7,7 @@
   var WHATSAPP = "5521966534511";    // (21) 96653-4511
   // URL do App da Web do Apps Script que grava os leads na aba "SITE CRUZEIRANDO".
   // Passo a passo em automacao/planilha-leads.gs. Vazio = não grava na planilha.
-  var PLANILHA_URL = "";
+  var PLANILHA_URL = "https://script.google.com/macros/s/AKfycbw6L4UEZmxG_xV6ZQBXBEd8MVSleK45D-qbyrhbStRy6XGH4SRnIkSyTGENfX-f8YQ/exec";
   // Vídeo do topo (ex.: "assets/video/hero.mp4"). Vazio = foto do navio.
   var HERO_VIDEO = "assets/video/hero-cruzeirando.mp4";
   var HERO_VIDEO_MOBILE = ""; // versão vertical opcional (ex.: "assets/video/hero-vertical.mp4")
