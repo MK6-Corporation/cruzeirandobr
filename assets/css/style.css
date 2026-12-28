@@ -313,3 +313,7 @@ h3{font-size:1.2rem}
 @media (max-width:1024px){.perfis{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.perfis{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.faixa__trilho{animation:none}.revela--esq,.revela--dir,.revela--zoom{transform:none}}
+
+/* vídeo do topo: no celular a área fica mais alta para o vídeo vertical aparecer */
+@media (max-width:860px){.hero__foto.com-video{height:62svh}}
+.hero__foto.com-video img{transition:opacity .6s}

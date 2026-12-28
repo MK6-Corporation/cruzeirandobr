@@ -22,6 +22,7 @@ COMO TROCAR OS CRUZEIROS (o mais importante)
 - O formulário de cotação lista os mesmos cruzeiros automaticamente.
 
 JÁ CONFIGURADO
+- Vídeo do topo: assets/video/hero-cruzeirando.mp4 (30 s, sem som, em loop; HERO_VIDEO em main.js)
 - Meta Pixel 1682151156723885 (assets/js/main.js)
 - CNPJ e Cadastur 59.488.136/0001-35 (Cadastur válido até 26/02/2027: renovar antes)
 - Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
@@ -29,8 +30,6 @@ JÁ CONFIGURADO
 PENDENTE
 [ ] PLANILHA_URL em assets/js/main.js: instalar automacao/planilha-leads.gs na planilha
     (instruções no topo do arquivo) e colar a URL /exec do App da Web
-[ ] Vídeos do cliente no topo: HERO_VIDEO e HERO_VIDEO_MOBILE em assets/js/main.js
-    (mp4 sem som, até ~4 MB, em assets/video/)
 [ ] Revisar a política de privacidade (privacidade.html é um rascunho)
 [ ] Foto oficial do Costa Diadema, se esse cruzeiro voltar ao site
 

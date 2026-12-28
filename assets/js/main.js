@@ -9,7 +9,7 @@
   // Passo a passo em automacao/planilha-leads.gs. Vazio = não grava na planilha.
   var PLANILHA_URL = "";
   // Vídeo do topo (ex.: "assets/video/hero.mp4"). Vazio = foto do navio.
-  var HERO_VIDEO = "";
+  var HERO_VIDEO = "assets/video/hero-cruzeirando.mp4";
   var HERO_VIDEO_MOBILE = ""; // versão vertical opcional (ex.: "assets/video/hero-vertical.mp4")
 
   /* ---------- META PIXEL ---------- */
@@ -161,11 +161,11 @@
   var heroMidia = document.getElementById("heroMidia");
   if (heroMidia && (HERO_VIDEO || HERO_VIDEO_MOBILE) && !reduzido) {
     var src = (window.innerWidth < 861 && HERO_VIDEO_MOBILE) ? HERO_VIDEO_MOBILE : (HERO_VIDEO || HERO_VIDEO_MOBILE);
-    var v = document.createElement("video");
+    var v = document.createElement("video"), fotoHero = heroImg;
     v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.setAttribute("muted", "");
     v.preload = "metadata"; v.poster = heroImg ? heroImg.currentSrc || heroImg.src : "";
     v.innerHTML = '<source src="' + src + '" type="video/mp4">';
-    v.addEventListener("canplay", function () { heroMidia.insertBefore(v, heroMidia.firstChild); if (heroImg) heroImg.style.opacity = "0"; }, { once: true });
+    v.addEventListener("canplay", function () { heroMidia.insertBefore(v, heroMidia.firstChild); heroMidia.classList.add("com-video"); if (fotoHero) fotoHero.style.opacity = "0"; }, { once: true });
     v.load(); v.play && v.play().catch(function () {});
     heroImg = null; // sem parallax quando há vídeo
   }
