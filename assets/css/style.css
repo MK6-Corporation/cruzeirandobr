@@ -317,3 +317,88 @@ h3{font-size:1.2rem}
 /* vídeo do topo: no celular a área fica mais alta para o vídeo vertical aparecer */
 @media (max-width:860px){.hero__foto.com-video{height:62svh}}
 .hero__foto.com-video img{transition:opacity .6s}
+
+/* ===== ajustes do cliente (29/12) ===== */
+.cruz__aviso{margin-top:.8rem;font-size:.78rem;color:#5b6b7e}
+.perfil__ico svg{display:block}
+
+/* depoimentos */
+.depos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.depo-card{background:#fff;border-radius:var(--raio);padding:1.8rem;box-shadow:var(--sombra);display:flex;flex-direction:column;justify-content:space-between;gap:1.2rem;position:relative}
+.depo-card::before{content:"“";font-family:var(--t);font-weight:800;font-size:3.4rem;line-height:.6;color:var(--ouro);display:block;height:1.4rem}
+.depo-card blockquote{font-size:1.05rem;color:var(--grafite);line-height:1.55}
+.depo-card figcaption b{display:block;font-family:var(--t);font-weight:800;color:var(--nautico)}
+.depo-card figcaption span{font-size:.85rem;color:var(--marinho)}
+.depo-card:nth-child(1),.depo-card:nth-child(6){background:var(--nautico)}
+.depo-card:nth-child(1) blockquote,.depo-card:nth-child(6) blockquote{color:var(--off)}
+.depo-card:nth-child(1) figcaption b,.depo-card:nth-child(6) figcaption b{color:var(--off)}
+.depo-card:nth-child(1) figcaption span,.depo-card:nth-child(6) figcaption span{color:var(--oceano)}
+@media (max-width:1024px){.depos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.depos{grid-template-columns:1fr}}
+
+/* =====================================================================
+   VERSÃO CLARA (teste do cliente) · ativa com a classe .clara no <html>
+   off-white = fundo · branco = cartões · náutico = títulos e blocos de
+   destaque (preço) · marinho = palavra em destaque · grafite = texto ·
+   dourado = chamada acima do título e detalhes · oceano = detalhes
+   dentro dos blocos azuis
+   ===================================================================== */
+.clara body{background:var(--off);color:var(--grafite)}
+.clara .etiqueta{color:#9a7120}
+.clara .etiqueta::after{background:var(--ouro)}
+
+/* topo e menu */
+.clara .marca,.clara .menu a{color:var(--nautico)}
+.clara .menu a:not(.btn):hover{color:var(--marinho)}
+.clara .menu-btn span{background:var(--nautico)}
+.clara .topo.solido,.clara .topo.menu-on{background:rgba(247,244,236,.97);box-shadow:0 4px 20px rgba(11,31,59,.1)}
+
+/* hero */
+.clara .hero{background:var(--off);color:var(--nautico)}
+.clara .hero h1{color:var(--nautico)}
+.clara .hero h1 span{color:var(--marinho)}
+.clara .hero__sub{color:var(--grafite)}
+.clara .hero__fatos{border-top-color:var(--linha)}
+.clara .hero__fatos b{color:var(--nautico)}
+.clara .hero__fatos span{color:#4a5a6d}
+.clara .hero__foto::after{background:linear-gradient(180deg,rgba(247,244,236,.55) 0%,rgba(247,244,236,0) 25%,rgba(247,244,236,0) 62%,var(--off) 100%)}
+@media (min-width:861px){
+  .clara .hero__foto::after{background:linear-gradient(90deg,var(--off) 0%,rgba(247,244,236,.3) 20%,rgba(247,244,236,0) 42%),linear-gradient(180deg,rgba(247,244,236,.5) 0%,rgba(247,244,236,0) 18%)}
+}
+.clara .btn--linha{border-color:var(--nautico);color:var(--nautico)}
+.clara .btn--linha:hover{background:rgba(11,31,59,.06)}
+
+/* faixa: fundo branco, LGBTQIA+ continua nas cores da bandeira */
+.clara .faixa{background:#fff;color:var(--nautico);border-block-color:var(--linha)}
+
+/* seções que eram escuras ficam claras, separadas por um fio */
+.clara .sec--escuro{background:var(--off);color:var(--grafite);border-top:1px solid var(--linha)}
+.clara .sec--escuro h2{color:var(--nautico)}
+.clara .card-esc,.clara .passos li{background:#fff;border:1px solid var(--linha);box-shadow:var(--sombra)}
+.clara .card-esc h3,.clara .passos h3{color:var(--nautico)}
+.clara .card-esc p,.clara .passos p{color:#3d4d60}
+.clara .passos span{color:var(--ouro)}
+.clara .cotacao__texto p{color:#3d4d60}
+.clara .cotacao__lista li{color:var(--grafite)}
+.clara .cotacao__lista li::before{background:var(--ouro)}
+.clara .form{background:#fff;box-shadow:var(--sombra);border:1px solid var(--linha)}
+.clara .campo input,.clara .campo select{background:var(--off)}
+
+/* preço em bloco náutico, como nos posts */
+.clara .cruz__preco{background:var(--nautico);color:var(--off);border:0;border-radius:18px;padding:1rem 1.2rem;margin-top:auto}
+.clara .cruz__preco small,.clara .cruz__nota{color:#cfd9e5}
+.clara .cruz__valor{color:#fff}
+.clara .cruz__valor em,.clara .cruz__parcela{color:var(--oceano)}
+.clara .cruz .btn--marinho{background:var(--nautico)}
+.clara .cruz__tag{box-shadow:0 2px 8px rgba(11,31,59,.2)}
+
+/* fechamento */
+.clara .fecho{background:var(--off);color:var(--nautico);border-top:1px solid var(--linha)}
+.clara .fecho p{color:var(--marinho)}
+
+@media (max-width:860px){
+  .clara .menu{background:var(--off);box-shadow:0 20px 30px rgba(11,31,59,.12)}
+  .clara .menu a{border-bottom-color:var(--linha)}
+}
+/* na versão clara o topo tem fundo próprio, para o menu ficar legível sobre qualquer cena do vídeo */
+.clara .topo{background:rgba(247,244,236,.94);box-shadow:0 1px 0 var(--linha)}

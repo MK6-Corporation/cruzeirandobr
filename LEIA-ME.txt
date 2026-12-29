@@ -18,19 +18,22 @@ COMO TROCAR OS CRUZEIROS (o mais importante)
 - Os filtros (Réveillon, Travessias...) aparecem sozinhos conforme as categorias usadas.
 - Fotos: cada cruzeiro tem uma lista "fotos" que vira um carrossel no cartão:
     fotos: [ { src:"assets/img/arquivo.webp", alt:"descrição", credito:"Foto: autor · licença" } ]
-  Use só foto do navio anunciado (webp, até ~200 KB). Fotos da Wikimedia Commons exigem o crédito.
+  Use só foto do navio anunciado (webp, até ~270 KB). As fotos atuais vêm do banco de imagens
+  oficial da MSC (mscpressarea.com), enviadas pelo cliente, com o crédito "Foto: MSC Cruzeiros".
+- "aviso" é a frase pequena abaixo do preço de cada cartão.
 - O formulário de cotação lista os mesmos cruzeiros automaticamente.
 
 JÁ CONFIGURADO
+- Versão clara para comparação: .../cruzeirandobr/clara.html (mesmo site, com as cores claras
+  do manual). As regras dela ficam no fim de assets/css/style.css, na parte "VERSÃO CLARA".
 - Planilha de leads: Apps Script implantado (PLANILHA_URL em main.js). Se reimplantar com
   "Nova implantação", a URL muda e precisa ser trocada em main.js; prefira "Gerenciar implantações > Editar".
-- Vídeo do topo: assets/video/hero-cruzeirando.mp4 (30 s, sem som, em loop; HERO_VIDEO em main.js)
+- Vídeo do topo: assets/video/hero-cruzeirando.mp4 (41 s, sem som, em loop; HERO_VIDEO em main.js)
 - Meta Pixel 1682151156723885 (assets/js/main.js)
 - CNPJ e Cadastur 59.488.136/0001-35 (Cadastur válido até 26/02/2027: renovar antes)
 - Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
 
 PENDENTE
-[ ] Revisar a política de privacidade (privacidade.html é um rascunho)
 [ ] Foto oficial do Costa Diadema, se esse cruzeiro voltar ao site
 
 EVENTOS DO META PIXEL (assets/js/main.js)

@@ -26,12 +26,13 @@
      precoNota   o que o preço considera (cabine, ocupação, taxas)
      destaque    frase curta opcional (ex.: forma de pagamento confirmada)
      parcela     texto opcional de parcelamento confirmado na cotação
+     aviso       frase pequena abaixo do preço (ex.: sujeito a disponibilidade)
      fotos       lista de fotos do carrossel: { src, alt, credito }
-                 (credito só quando a licença pede, ex.: fotos do Wikimedia Commons)
+                 (fotos atuais: banco de imagens oficial da MSC, mscpressarea.com)
                  sem foto confirmada do navio, deixe fotos: [] (fundo azul com o nome)
    ========================================================================= */
 
-window.CRUZEIROS_ATUALIZADO_EM = "16/12/2026"; // data da consulta dos valores (Krooze)
+window.CRUZEIROS_ATUALIZADO_EM = "16/12/2026"; // data da consulta dos valores (Krooze); não aparece mais no site
 
 window.CRUZEIROS = [
   {
@@ -47,13 +48,15 @@ window.CRUZEIROS = [
     roteiro: ["Santos", "Balneário Camboriú", "Buenos Aires", "Punta del Este", "Santos"],
     preco: 8661,
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
-    parcela: "ou 12x de R$ 1.443,51 sem juros (cabine para 2)",
+    parcela: "Cabine para 2: 12x de R$ 1.443,51 sem juros no cartão",
+    aviso: "Valores e cabines sujeitos a disponibilidade e alteração até a reserva.",
     destaque: "Passa a virada do ano em Punta del Este, no Uruguai.",
     fotos: [
-      { src: "assets/img/msc-meraviglia.webp", alt: "Navio MSC Meraviglia navegando" },
-      { src: "assets/img/msc-meraviglia-deck.webp", alt: "Deck da piscina do MSC Meraviglia" },
-      { src: "assets/img/msc-meraviglia-islandia.webp", alt: "MSC Meraviglia atracado na Islândia", credito: "Foto: Laurent Petelet · CC BY-SA 4.0" },
-      { src: "assets/img/msc-meraviglia-malta.webp", alt: "MSC Meraviglia no Grand Harbour, em Malta", credito: "Foto: Estormiz · CC0" }
+      { src: "assets/img/meraviglia-1-exterior.webp", alt: "Navio MSC Meraviglia navegando em alto-mar", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/meraviglia-2-piscina.webp", alt: "Deck da piscina do MSC Meraviglia", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/meraviglia-3-teatro.webp", alt: "Teatro do MSC Meraviglia", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/meraviglia-4-galeria.webp", alt: "Galeria de lojas com teto de vitral do MSC Meraviglia", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/meraviglia-5-toboagua.webp", alt: "Toboágua no deck do MSC Meraviglia", credito: "Foto: MSC Cruzeiros" }
     ]
   },
   {
@@ -69,13 +72,15 @@ window.CRUZEIROS = [
     roteiro: ["Santos", "Búzios", "Salvador", "Praia de Copacabana", "Ilhabela", "Santos"],
     preco: 8951,
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
-    parcela: "ou 12x de R$ 1.491,84 sem juros (cabine para 2)",
-    destaque: "O navio está em Copacabana na noite de 31/12. Roteiro só pelo Brasil: basta o RG.",
+    parcela: "Cabine para 2: 12x de R$ 1.491,84 sem juros no cartão",
+    aviso: "Valores e cabines sujeitos a disponibilidade e alteração até a reserva.",
+    destaque: "Vire o ano assistindo aos fogos de Copacabana direto do navio.",
     fotos: [
-      { src: "assets/img/msc-virtuosa-card.webp", alt: "Navio MSC Virtuosa em alto-mar" },
-      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+      { src: "assets/img/virtuosa-1-exterior.webp", alt: "Navio MSC Virtuosa navegando em alto-mar", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-2-piscina.webp", alt: "Deck da piscina do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-3-galeria.webp", alt: "Galeria com restaurantes e teto de LED do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-4-escada.webp", alt: "Escadaria de vidro com vista para o mar no MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-5-toboaguas.webp", alt: "Parque aquático com toboáguas do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" }
     ]
   },
   {
@@ -89,37 +94,41 @@ window.CRUZEIROS = [
     porto: "Rio de Janeiro (RJ)",
     noites: 16,
     roteiro: ["Rio de Janeiro", "Búzios", "Salvador", "Maceió", "Santa Cruz de Tenerife", "Tânger", "Barcelona"],
-    preco: 8773,
+    preco: 8323,
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
-    parcela: "ou 12x de R$ 1.462,17 sem juros (cabine para 2)",
+    parcela: "Cabine para 2: 12x de R$ 1.387,17 sem juros no cartão",
+    aviso: "Valores e cabines sujeitos a disponibilidade e alteração até a reserva.",
     destaque: "Cruza o Atlântico com paradas nas Canárias e no Marrocos. A volta (aéreo) é à parte.",
     fotos: [
-      { src: "assets/img/msc-virtuosa-card.webp", alt: "Navio MSC Virtuosa em alto-mar" },
-      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+      { src: "assets/img/virtuosa-2-piscina.webp", alt: "Deck da piscina do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-1-exterior.webp", alt: "Navio MSC Virtuosa navegando em alto-mar", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-3-galeria.webp", alt: "Galeria com restaurantes e teto de LED do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-4-escada.webp", alt: "Escadaria de vidro com vista para o mar no MSC Virtuosa", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/virtuosa-5-toboaguas.webp", alt: "Parque aquático com toboáguas do MSC Virtuosa", credito: "Foto: MSC Cruzeiros" }
     ]
   },
   {
-    id: "virtuosa-brasil-barcelona-santos",
+    id: "divina-santos-barcelona-2027",
     categoria: "travessia",
     etiqueta: "Travessia · Europa",
-    navio: "MSC Virtuosa",
+    navio: "MSC Divina",
     companhia: "MSC Cruzeiros",
     titulo: "De Santos a Barcelona",
-    saida: "2027-04-03",
+    saida: "2027-03-14",
     porto: "Santos (SP)",
-    noites: 17,
-    roteiro: ["Santos", "Rio de Janeiro", "Búzios", "Salvador", "Maceió", "Santa Cruz de Tenerife", "Tânger", "Barcelona"],
-    preco: 8912,
+    noites: 16,
+    roteiro: ["Santos", "Rio de Janeiro", "Salvador", "Maceió", "Santa Cruz de Tenerife", "Casablanca", "Málaga", "Alicante", "Barcelona"],
+    preco: 8733,
     precoNota: "cabine interna, 2 pessoas por cabine, taxa de serviço inclusa",
-    parcela: "ou 12x de R$ 1.485,34 sem juros (cabine para 2)",
-    destaque: "Mesma travessia, embarcando um dia antes em Santos. A volta (aéreo) é à parte.",
+    parcela: "Cabine para 2: 12x de R$ 1.455,51 sem juros no cartão",
+    aviso: "Valores e cabines sujeitos a disponibilidade e alteração até a reserva.",
+    destaque: "Cruza o Atlântico com paradas nas Canárias e no Marrocos. A volta (aéreo) é à parte.",
     fotos: [
-      { src: "assets/img/msc-virtuosa.webp", alt: "Navio MSC Virtuosa em alto-mar" },
-      { src: "assets/img/msc-virtuosa-piscina.webp", alt: "Deck da piscina do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-piscina-coberta.webp", alt: "Piscina coberta do MSC Virtuosa" },
-      { src: "assets/img/msc-virtuosa-geiranger.webp", alt: "MSC Virtuosa navegando em um fiorde da Noruega", credito: "Foto: Virtual-Pano · CC BY-SA 4.0" }
+      { src: "assets/img/divina-1-exterior.webp", alt: "Navio MSC Divina navegando em alto-mar", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/divina-2-aerea.webp", alt: "Vista aérea do MSC Divina navegando", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/divina-3-piscina-coberta.webp", alt: "Piscina coberta do MSC Divina", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/divina-4-deck.webp", alt: "Deck das piscinas do MSC Divina", credito: "Foto: MSC Cruzeiros" },
+      { src: "assets/img/divina-5-toboagua.webp", alt: "Toboágua no deck do MSC Divina", credito: "Foto: MSC Cruzeiros" }
     ]
   }
 ];

@@ -85,6 +85,7 @@
         (c.roteiro && c.roteiro.length ? '<ul class="roteiro" aria-label="Roteiro">' + c.roteiro.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + '</ul>' : "") +
         (c.destaque ? '<p class="cruz__destaque">' + esc(c.destaque) + '</p>' : "") +
         '<div class="cruz__preco">' + preco + '</div>' +
+        (c.aviso ? '<p class="cruz__aviso">' + esc(c.aviso) + '</p>' : "") +
         '<a class="btn btn--marinho" data-cotar="' + esc(c.id) + '" href="#cotacao">Quero cotar este cruzeiro</a>' +
       '</div></article>';
   }
@@ -114,7 +115,7 @@
     }
     var aviso = document.getElementById("avisoValores");
     if (aviso && lista.length) {
-      aviso.textContent = "Valores por pessoa consultados em " + (window.CRUZEIROS_ATUALIZADO_EM || "") + ", na ocupação e cabine indicadas. Tarifas e disponibilidade são definidas pelas companhias e podem mudar até a confirmação da reserva.";
+      aviso.textContent = "Valores por pessoa, na ocupação e cabine indicadas. Tarifas e disponibilidade são definidas pelas companhias e podem mudar até a confirmação da reserva.";
     }
   }
 
@@ -140,7 +141,7 @@
 
   /* ---------- MOVIMENTO NA ROLAGEM ---------- */
   // cascata: itens de grade entram um depois do outro
-  document.querySelectorAll(".grade, .passos, .perfis, .time").forEach(function (g) {
+  document.querySelectorAll(".grade, .passos, .perfis, .time, .depos").forEach(function (g) {
     Array.prototype.forEach.call(g.children, function (el, i) { el.style.setProperty("--atraso", (i * 0.09).toFixed(2) + "s"); });
   });
   document.querySelectorAll(".sobre__texto, .cotacao__texto, .duvidas .sec__topo").forEach(function (el) { el.classList.add("revela--esq"); });
