@@ -335,3 +335,48 @@ h3{font-size:1.2rem}
 .depo-card:nth-child(1) figcaption span,.depo-card:nth-child(6) figcaption span{color:var(--oceano)}
 @media (max-width:1024px){.depos{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.depos{grid-template-columns:1fr}}
+
+/* =====================================================================
+   VERSÃO FINAL (aprovada em 30/12/2026): topo claro e restante em azul.
+   Menu, vídeo do topo e faixa usam o off-white; daí para baixo, o site
+   segue com as seções azuis e claras alternadas.
+   ===================================================================== */
+/* menu: sempre com fundo off-white, legível sobre qualquer cena do vídeo */
+.topo{background:rgba(247,244,236,.94);box-shadow:0 1px 0 var(--linha)}
+.topo.solido,.topo.menu-on{background:rgba(247,244,236,.97);box-shadow:0 4px 20px rgba(11,31,59,.1)}
+.marca,.menu a{color:var(--nautico)}
+.menu a:not(.btn):hover{color:var(--marinho)}
+.menu-btn span{background:var(--nautico)}
+
+/* topo claro */
+.hero{background:var(--off);color:var(--nautico)}
+.hero .etiqueta{color:#9a7120}
+.hero h1{color:var(--nautico)}
+.hero h1 span{color:var(--marinho)}
+.hero__sub{color:var(--grafite)}
+.hero__fatos{border-top-color:var(--linha)}
+.hero__fatos b{color:var(--nautico)}
+.hero__fatos span{color:#4a5a6d}
+.hero__foto::after{background:linear-gradient(180deg,rgba(247,244,236,.55) 0%,rgba(247,244,236,0) 25%,rgba(247,244,236,0) 62%,var(--off) 100%)}
+@media (min-width:861px){
+  .hero__foto::after{background:linear-gradient(90deg,var(--off) 0%,rgba(247,244,236,.3) 20%,rgba(247,244,236,0) 42%),linear-gradient(180deg,rgba(247,244,236,.5) 0%,rgba(247,244,236,0) 18%)}
+}
+.hero .btn--linha{border-color:var(--nautico);color:var(--nautico)}
+.hero .btn--linha:hover{background:rgba(11,31,59,.06)}
+
+/* faixa branca; LGBTQIA+ continua nas cores da bandeira */
+.faixa{background:#fff;color:var(--nautico);border-block-color:var(--linha)}
+
+/* "Para quem" em azul, com cartões escuros */
+.sec--perfis .sec__sub{color:#cfd9e5}
+.sec--perfis .perfil{background:var(--card-esc);border:1px solid rgba(63,167,214,.15);box-shadow:none}
+.sec--perfis .perfil:hover{box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.sec--perfis .perfil h3{color:var(--oceano)}
+.sec--perfis .perfil p{color:#cfd9e5}
+.sec--perfis .perfil__ico{background:rgba(63,167,214,.14);color:var(--oceano)}
+
+@media (max-width:860px){
+  .menu{background:var(--off);box-shadow:0 20px 30px rgba(11,31,59,.12)}
+  .menu a{border-bottom-color:var(--linha)}
+}
+.sec--perfis .perfil__ico--arco{background:linear-gradient(180deg,#e40303 0 16.6%,#ff8c00 0 33.3%,#ffed00 0 50%,#008026 0 66.6%,#004dff 0 83.3%,#750787 0)}

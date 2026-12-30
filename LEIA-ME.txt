@@ -32,7 +32,9 @@ JÁ CONFIGURADO
 - Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
 
 PENDENTE
-Nada pendente. Versão final aprovada pelo cliente em 30/12/2026 (versão azul).
+Nada pendente. Versão final aprovada pelo cliente em 30/12/2026: topo claro (menu, vídeo e
+faixa em off-white) e o restante do site em azul. Regras no fim de assets/css/style.css,
+na parte "VERSÃO FINAL".
 (Se o Costa Diadema voltar ao site, usar foto oficial do navio.)
 
 EVENTOS DO META PIXEL (assets/js/main.js)
