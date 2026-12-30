@@ -24,8 +24,6 @@ COMO TROCAR OS CRUZEIROS (o mais importante)
 - O formulário de cotação lista os mesmos cruzeiros automaticamente.
 
 JÁ CONFIGURADO
-- Versão clara para comparação: .../cruzeirandobr/clara.html (mesmo site, com as cores claras
-  do manual). As regras dela ficam no fim de assets/css/style.css, na parte "VERSÃO CLARA".
 - Planilha de leads: Apps Script implantado (PLANILHA_URL em main.js). Se reimplantar com
   "Nova implantação", a URL muda e precisa ser trocada em main.js; prefira "Gerenciar implantações > Editar".
 - Vídeo do topo: assets/video/hero-cruzeirando.mp4 (41 s, sem som, em loop; HERO_VIDEO em main.js)
@@ -34,7 +32,8 @@ JÁ CONFIGURADO
 - Preços confirmados no Krooze em 16/12/2026 (prints do orçamento)
 
 PENDENTE
-[ ] Foto oficial do Costa Diadema, se esse cruzeiro voltar ao site
+Nada pendente. Versão final aprovada pelo cliente em 30/12/2026 (versão azul).
+(Se o Costa Diadema voltar ao site, usar foto oficial do navio.)
 
 EVENTOS DO META PIXEL (assets/js/main.js)
 - PageView ........ ao abrir a página
